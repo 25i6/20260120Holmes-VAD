@@ -1,3 +1,5 @@
+# https://www.dropbox.com/scl/fi/3tfxhcd61xudx2f9lrpx0/HolmesVAD_izm.paper?rlkey=30nmqo8785l7o27g596k2meiy&dl=0
+#　CUDA_VISIBLE_DEVICES=0 python demo/gradio_demo.py
 import shutil
 import subprocess
 
@@ -138,7 +140,8 @@ def clear_history(state, state_):
 
 if __name__ == "__main__":
     conv_mode = "llava_v1"
-    model_path = './checkpoints/HolmesVAD-7B'
+    #model_path = './checkpoints/HolmesVAD-7B'
+    model_path = 'ppxin321/HolmesVAD-7B'
     model_base = None
     cache_dir = './cache_dir'
     device = 'cuda:0'
